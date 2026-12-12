@@ -12,7 +12,7 @@ export default function HomePage() {
   const { t, i18n } = useTranslation('common');
 
   useEffect(() => {
-    document.title = 'NS Staff Portfolio';
+    document.title = 'NMT Staff Portfolio';
   }, []);
   const [staffSearch, setStaffSearch] = useState('');
   const [projectSearch, setProjectSearch] = useState('');

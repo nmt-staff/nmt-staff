@@ -1,6 +1,6 @@
 {
   "nav": {
-    "nsStaff": "NS Staff",
+    "nmtStaff": "NMT Staff",
     "companyDates": "Since 2020",
     "news": "Articles",
     "developers": "Developers",
@@ -25,7 +25,7 @@
     "developers": "Developers"
   },
   "siteOverlay": {
-    "email": "ns-staff@example.com",
+    "email": "nmt-staff@example.com",
     "telegram": "https://t.me/north_studios",
     "x": "https://x.com/your_profile"
   },
@@ -34,7 +34,7 @@
     "telegram": "Telegram Channel",
     "github": "GitHub",
     "x": "X",
-    "varepsilon": "Varepsilon"
+    "vareps": "Vareps"
   },
   "languages": {
     "Russian": "Russian",

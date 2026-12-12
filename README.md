@@ -1,4 +1,4 @@
-# 🌌 NS Staff
+# 🌌 NMT Staff
 
 Catalog of developers, projects, and articles for the NS team – built on top of Express + SQLite backend and a modern React/Tailwind frontend.
 
@@ -23,7 +23,7 @@ Catalog of developers, projects, and articles for the NS team – built on top o
 ### Project Structure
 
 ```text
-NS-Staff/
+NMT-Staff/
 ├── client/                 # React + Vite frontend
 │   ├── src/
 │   │   ├── App.tsx         # Router and app shell
@@ -120,7 +120,7 @@ npm start
 - API endpoints (see `server/routes.ts`):
   - `GET /api/developers` – list all developers (staff members).
   - `GET /api/developers/:endpoint` – developer details.
-  - `POST /api/developers` – create developer (requires `id` = Varepsilon ID, `endpoint`, `name`).
+  - `POST /api/developers` – create developer (requires `id` = Vareps ID, `endpoint`, `name`).
   - `PUT /api/developers/:endpoint` – update developer.
   - `DELETE /api/developers/:endpoint` – delete developer.
   - `POST /api/staff/:endpoint/photo/:num` – upload developer photo (1–3).

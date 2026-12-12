@@ -19,7 +19,7 @@ export default function NewsListPage() {
   });
 
   useEffect(() => {
-    document.title = 'NS Staff Portfolio';
+    document.title = 'NMT Staff Portfolio';
   }, []);
 
   const filteredArticles = articles?.filter((article) => {

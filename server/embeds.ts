@@ -43,7 +43,7 @@ export function generateMetaTags(options: {
   type?: string;
   siteName?: string;
 }) {
-  const { title, description, image, url, type = "website", siteName = "NS Staff Portfolio" } = options;
+  const { title, description, image, url, type = "website", siteName = "NMT Staff Portfolio" } = options;
 
   const safeTitle = sanitizeForMeta(title, 150);
   const safeDescription = sanitizeForMeta(description);
@@ -52,7 +52,7 @@ export function generateMetaTags(options: {
   const safeSiteName = escapeHtmlAttribute(siteName);
 
   const tags = [
-    `<title>NS Staff Portfolio</title>`,
+    `<title>NMT Staff Portfolio</title>`,
     `<meta property="og:site_name" content="${safeSiteName}" />`,
     `<meta property="og:title" content="${safeTitle}" />`,
     `<meta property="og:description" content="${safeDescription}" />`,

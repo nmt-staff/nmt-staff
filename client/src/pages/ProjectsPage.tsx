@@ -13,7 +13,7 @@ export default function ProjectsPage() {
   const [search, setSearch] = useState('');
 
   useEffect(() => {
-    document.title = 'NS Staff Portfolio';
+    document.title = 'NMT Staff Portfolio';
   }, []);
 
   const { data: projects, isLoading } = useQuery<Project[]>({

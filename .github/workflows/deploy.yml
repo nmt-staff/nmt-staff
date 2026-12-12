@@ -1,4 +1,4 @@
-name: Build and Deploy NS-Staff
+name: Build and Deploy NMT-Staff
 on:
   push:
     branches: [main]
@@ -19,11 +19,11 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/north-studios/ns-staff:${{ github.sha }},ghcr.io/north-studios/ns-staff:latest
+          tags: ghcr.io/nmt-staff/nmt-staff:${{ github.sha }},ghcr.io/nmt-staff/nmt-staff:latest
       - uses: appleboy/ssh-action@v1.2.2
         with:
           host: ${{ secrets.SERVER_HOST }}
           port: ${{ secrets.SERVER_PORT }}
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SERVER_SSH_KEY }}
-          script: /opt/scripts/deploy-app.sh ns-staff ${{ github.sha }}
+          script: /opt/scripts/deploy-app.sh nmt-staff ${{ github.sha }}

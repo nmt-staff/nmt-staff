@@ -37,7 +37,7 @@ export default function StaffDetailPage() {
   const displayName = staff ? getLocalizedValue(staff.name, i18n.language) : '';
 
   useEffect(() => {
-    document.title = 'NS Staff Portfolio';
+    document.title = 'NMT Staff Portfolio';
   }, []);
 
   const { data: allProjects } = useQuery<Project[]>({
@@ -216,7 +216,7 @@ export default function StaffDetailPage() {
                                 className="hover:underline"
                                 data-testid={`contact-vare-${staff.endpoint}`}
                               >
-                                {t('contacts.varepsilon', { defaultValue: 'Varepsilon' })}
+                                {t('contacts.vareps', { defaultValue: 'Vareps' })}
                               </a>
                             </div>
                           )}

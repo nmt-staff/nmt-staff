@@ -25,7 +25,7 @@ export default function NewsDetailPage() {
   const title = article ? getLocalizedValue(article.title, i18n.language) : '';
 
   useEffect(() => {
-    document.title = 'NS Staff Portfolio';
+    document.title = 'NMT Staff Portfolio';
   }, []);
 
   if (isError || (isFetched && !article)) return <NotFound />;

@@ -31,7 +31,7 @@ function getApiKeyFromRequest(req: Request): string | null {
 }
 
 function resolveBaseUrl(req: Request): string {
-  // Highest priority: explicit override via env (e.g. PUBLIC_BASE_URL=https://ns-staff.ovcharenski.ru)
+  // Highest priority: explicit override via env (e.g. PUBLIC_BASE_URL=https://nmt-staff.ovcharenski.ru)
   const override = process.env.PUBLIC_BASE_URL;
   if (override) return override.replace(/\/$/, "");
 

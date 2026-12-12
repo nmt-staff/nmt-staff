@@ -23,7 +23,7 @@ export default function ProjectDetailPage() {
   });
 
   useEffect(() => {
-    document.title = 'NS Staff Portfolio';
+    document.title = 'NMT Staff Portfolio';
   }, []);
 
   const { data: allStaff } = useQuery<StaffMember[]>({

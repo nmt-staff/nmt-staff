@@ -65,7 +65,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                   <div className="w-8 h-8 rounded-md flex items-center justify-center">
                     <img src="/favicon.png" alt="Logo" className="w-6 h-6" />
                   </div>
-                  <span className="font-display font-semibold text-lg">{t('nav.nsStaff')}</span>
+                  <span className="font-display font-semibold text-lg">{t('nav.nmtStaff')}</span>
                 </div>
               </TooltipTrigger>
               {(showCompanyDates ?? true) && hasSiteOverlay && (
@@ -197,7 +197,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                         className="hover:text-primary transition-colors"
                         data-testid={`link-contact-vare-${staff.endpoint}`}
                       >
-                        {t('contacts.varepsilon', { defaultValue: 'Varepsilon' })}
+                        {t('contacts.vareps', { defaultValue: 'Vareps' })}
                       </a>
                     </div>
                   )}
@@ -265,7 +265,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                 <div className="mt-6 space-y-6">
                   <SheetHeader className="flex flex-row items-center justify-between">
                     <SheetTitle className="font-display text-xl">
-                      {t('nav.nsStaff')}
+                      {t('nav.nmtStaff')}
                     </SheetTitle>
                     <LanguageSwitcher />
                   </SheetHeader>
