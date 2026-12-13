@@ -8,7 +8,7 @@ import { readFileSync, existsSync } from "fs";
 import path from "path";
 
 const PORT = parseInt(process.env.PORT || "5784", 10);
-export const API_BASE = `http://localhost:${PORT}`;
+export const API_BASE = (process.env.API_BASE_URL || `http://localhost:${PORT}`).replace(/\/$/, "");
 
 export function getApiKey(): string {
   const key = process.env.API_KEY;
