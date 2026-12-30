@@ -10,6 +10,7 @@ import NewsListPage from "@/pages/NewsListPage";
 import NewsDetailPage from "@/pages/NewsDetailPage";
 import DevelopersPage from "@/pages/DevelopersPage";
 import ProjectsPage from "@/pages/ProjectsPage";
+import DropdownDemoPage from "@/pages/DropdownDemoPage";
 import NotFound from "@/pages/not-found";
 import "./lib/i18n";
 
@@ -28,6 +29,9 @@ function Router() {
       {/* Projects */}
       <Route path="/projects" component={ProjectsPage} />
       <Route path="/projects/:endpoint" component={ProjectDetailPage} />
+
+      {/* Standalone UI demo */}
+      <Route path="/dropdown-demo" component={DropdownDemoPage} />
 
       <Route component={NotFound} />
     </Switch>
@@ -54,8 +58,10 @@ function ScrollToTop({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     try {
       window.scrollTo({ top: 0, behavior: "auto" });
+      document.querySelector("main")?.scrollTo({ top: 0, behavior: "auto" });
     } catch {
       window.scrollTo(0, 0);
+      document.querySelector("main")?.scrollTo(0, 0);
     }
   }, [location]);
   return <>{children}</>;
