@@ -26,12 +26,12 @@
   },
   "siteOverlay": {
     "email": "nmt-staff@example.com",
-    "telegram": "https://t.me/north_studios",
+    "telegram": "https://t.me/nmt_staff",
     "x": "https://x.com/your_profile",
     "version": "С 2025"
   },
   "contacts": {
-    "email": "Эл. почта",
+    "email": "Почта",
     "telegram": "Telegram канал",
     "github": "GitHub",
     "x": "X",

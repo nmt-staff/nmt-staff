@@ -9,7 +9,7 @@ export default function NotFound() {
   return (
     <div className="min-h-screen w-full bg-background">
       <Header />
-      <div className="flex items-center justify-center pt-24 px-4">
+      <main className="flex items-center justify-center pt-24 pb-20 px-4">
         <Card className="w-full max-w-md">
           <CardContent className="pt-6">
             <div className="flex mb-4 gap-2">
@@ -22,7 +22,7 @@ export default function NotFound() {
             </p>
           </CardContent>
         </Card>
-      </div>
+      </main>
     </div>
   );
 }
