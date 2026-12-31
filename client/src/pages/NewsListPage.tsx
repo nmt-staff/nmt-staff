@@ -122,7 +122,7 @@ export default function NewsListPage() {
                                   e.stopPropagation();
                                   setLocation(`/developers/${authorEndpoint}`);
                                 }}
-                                className="underline-offset-2 hover:underline"
+                                className="underline underline-offset-2"
                               >
                                 {authorEndpoint}
                               </button>

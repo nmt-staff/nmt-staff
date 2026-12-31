@@ -82,7 +82,7 @@ export default function NewsDetailPage() {
                     {authorEndpoint ? (
                       <Link
                         href={`/developers/${authorEndpoint}`}
-                        className="font-medium underline-offset-2 hover:underline"
+                        className="font-medium underline underline-offset-2"
                       >
                         {authorEndpoint}
                       </Link>

@@ -76,7 +76,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                         <Mail className="w-4 h-4 text-muted-foreground" />
                         <a
                           href={`mailto:${siteEmail}`}
-                          className="hover:text-primary transition-colors"
+                          className="link-arrow"
                           onClick={(e) => {
                             // Не даём клику всплыть до ссылки-дома
                             e.stopPropagation();
@@ -93,7 +93,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                           href={siteTelegram}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="hover:text-primary transition-colors"
+                          className="link-arrow"
                           onClick={(e) => {
                             e.stopPropagation();
                           }}
@@ -109,7 +109,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                           href={siteX}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="hover:text-primary transition-colors"
+                          className="link-arrow"
                           onClick={(e) => {
                             e.stopPropagation();
                           }}
@@ -152,7 +152,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                         href={staff.contacts.telegram_channel}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-primary transition-colors"
+                        className="link-arrow"
                         data-testid={`link-contact-telegram-${staff.endpoint}`}
                       >
                         {t('contacts.telegram')}
@@ -166,7 +166,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                         href={staff.contacts.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-primary transition-colors"
+                        className="link-arrow"
                         data-testid={`link-contact-github-${staff.endpoint}`}
                       >
                         {t('contacts.github')}
@@ -180,7 +180,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                         href={staff.contacts.x}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-primary transition-colors"
+                        className="link-arrow"
                         data-testid={`link-contact-x-${staff.endpoint}`}
                       >
                         {t('contacts.x', { defaultValue: 'X' })}
@@ -194,7 +194,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                         href={staff.contacts.vare}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-primary transition-colors"
+                        className="link-arrow"
                         data-testid={`link-contact-vare-${staff.endpoint}`}
                       >
                         {t('contacts.vareps', { defaultValue: 'Vareps' })}
@@ -208,14 +208,11 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
         </div>
 
         {/* Main navigation */}
-        <nav className="hidden md:flex items-center gap-4 text-sm flex-1">
+        <nav className="hidden md:flex items-center gap-6 text-sm flex-1">
           <Link href="/news">
             <a
               className={
-                'px-3 py-1.5 rounded-full border transition-colors ' +
-                (isActive('/news')
-                  ? 'border-primary text-primary bg-primary/10'
-                  : 'border-transparent text-muted-foreground hover:border-border hover:text-foreground')
+                'nav-tab' + (isActive('/news') ? ' nav-tab-active' : '')
               }
             >
               {t('nav.news', { defaultValue: 'Articles' })}
@@ -224,10 +221,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
           <Link href="/developers">
             <a
               className={
-                'px-3 py-1.5 rounded-full border transition-colors ' +
-                (isActive('/developers')
-                  ? 'border-primary text-primary bg-primary/10'
-                  : 'border-transparent text-muted-foreground hover:border-border hover:text-foreground')
+                'nav-tab' + (isActive('/developers') ? ' nav-tab-active' : '')
               }
             >
               {t('nav.developers', { defaultValue: 'Developers' })}
@@ -236,10 +230,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
           <Link href="/projects">
             <a
               className={
-                'px-3 py-1.5 rounded-full border transition-colors ' +
-                (isActive('/projects')
-                  ? 'border-primary text-primary bg-primary/10'
-                  : 'border-transparent text-muted-foreground hover:border-border hover:text-foreground')
+                'nav-tab' + (isActive('/projects') ? ' nav-tab-active' : '')
               }
             >
               {t('nav.projects', { defaultValue: 'Projects' })}
@@ -270,14 +261,11 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                     <LanguageSwitcher />
                   </SheetHeader>
 
-                  <nav className="flex flex-col gap-5 text-sm">
+                  <nav className="flex flex-col items-start gap-4 text-sm">
                     <Link href="/news">
                       <a
                         className={
-                          'rounded-full border px-4 py-2 transition-colors ' +
-                          (isActive('/news')
-                            ? 'border-primary text-primary bg-primary/10'
-                            : 'border-border text-foreground hover:bg-accent hover:text-accent-foreground')
+                          'nav-tab' + (isActive('/news') ? ' nav-tab-active' : '')
                         }
                         onClick={() => setMobileMenuOpen(false)}
                       >
@@ -287,10 +275,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                     <Link href="/developers">
                       <a
                         className={
-                          'rounded-full border px-4 py-2 transition-colors ' +
-                          (isActive('/developers')
-                            ? 'border-primary text-primary bg-primary/10'
-                            : 'border-border text-foreground hover:bg-accent hover:text-accent-foreground')
+                          'nav-tab' + (isActive('/developers') ? ' nav-tab-active' : '')
                         }
                         onClick={() => setMobileMenuOpen(false)}
                       >
@@ -300,10 +285,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                     <Link href="/projects">
                       <a
                         className={
-                          'rounded-full border px-4 py-2 transition-colors ' +
-                          (isActive('/projects')
-                            ? 'border-primary text-primary bg-primary/10'
-                            : 'border-border text-foreground hover:bg-accent hover:text-accent-foreground')
+                          'nav-tab' + (isActive('/projects') ? ' nav-tab-active' : '')
                         }
                         onClick={() => setMobileMenuOpen(false)}
                       >
@@ -319,7 +301,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                           <Mail className="w-4 h-4 text-muted-foreground" />
                           <a
                             href={`mailto:${siteEmail}`}
-                            className="hover:text-primary transition-colors break-all"
+                            className="link-arrow break-all"
                           >
                             {siteEmail}
                           </a>
@@ -332,7 +314,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                             href={siteTelegram}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hover:text-primary transition-colors break-all"
+                            className="link-arrow break-all"
                           >
                             {t('contacts.telegram')}
                           </a>
@@ -345,7 +327,7 @@ export function Header({ staff, showCompanyDates }: HeaderProps) {
                             href={siteX}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hover:text-primary transition-colors break-all"
+                            className="link-arrow break-all"
                           >
                             {t('contacts.x', { defaultValue: 'X' })}
                           </a>

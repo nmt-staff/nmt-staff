@@ -171,7 +171,7 @@ export default function StaffDetailPage() {
                           {staff.contacts.email && (
                             <div className="flex items-center gap-3 text-sm">
                               <Mail className="w-4 h-4 text-muted-foreground" />
-                              <a href={`mailto:${staff.contacts.email}`} className="hover:underline" data-testid={`contact-email-${staff.endpoint}`}>
+                              <a href={`mailto:${staff.contacts.email}`} className="link-arrow" data-testid={`contact-email-${staff.endpoint}`}>
                                 {staff.contacts.email}
                               </a>
                             </div>
@@ -179,7 +179,7 @@ export default function StaffDetailPage() {
                           {staff.contacts.telegram_channel && (
                             <div className="flex items-center gap-3 text-sm">
                               <Send className="w-4 h-4 text-muted-foreground" />
-                              <a href={staff.contacts.telegram_channel} target="_blank" rel="noopener noreferrer" className="hover:underline" data-testid={`contact-telegram-${staff.endpoint}`}>
+                              <a href={staff.contacts.telegram_channel} target="_blank" rel="noopener noreferrer" className="link-arrow" data-testid={`contact-telegram-${staff.endpoint}`}>
                                 {t('contacts.telegram')}
                               </a>
                             </div>
@@ -187,7 +187,7 @@ export default function StaffDetailPage() {
                           {staff.contacts.github && (
                             <div className="flex items-center gap-3 text-sm">
                               <Github className="w-4 h-4 text-muted-foreground" />
-                              <a href={staff.contacts.github} target="_blank" rel="noopener noreferrer" className="hover:underline" data-testid={`contact-github-${staff.endpoint}`}>
+                              <a href={staff.contacts.github} target="_blank" rel="noopener noreferrer" className="link-arrow" data-testid={`contact-github-${staff.endpoint}`}>
                                 {t('contacts.github')}
                               </a>
                             </div>
@@ -199,7 +199,7 @@ export default function StaffDetailPage() {
                                 href={staff.contacts.x}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="hover:underline"
+                                className="link-arrow"
                                 data-testid={`contact-x-${staff.endpoint}`}
                               >
                                 {t('contacts.x', { defaultValue: 'X' })}
@@ -213,7 +213,7 @@ export default function StaffDetailPage() {
                                 href={staff.contacts.vare}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="hover:underline"
+                                className="link-arrow"
                                 data-testid={`contact-vare-${staff.endpoint}`}
                               >
                                 {t('contacts.vareps', { defaultValue: 'Vareps' })}
